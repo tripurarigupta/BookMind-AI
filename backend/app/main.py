@@ -14,11 +14,15 @@ from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI(
     title="BookMind AI",
     version="1.0.0",
-    description="AI powered book recommendation platform"
+    description="AI powered book recommendation platform",
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None
 )
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "http://localhost:5173",
         "https://bookmind-books.vercel.app",
     ],
     allow_credentials=True,

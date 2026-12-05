@@ -56,6 +56,7 @@ const Login = () => {
                         placeholder="Password"
                         onChange={(e) => setPassword(e.target.value)}
                     />
+                    {` Demo:- demo@gmail.com,  demo12345`}
                     <button type="submit" disabled={loading}>
                         {loading ? "Signing in..." : "Login"}
                     </button>
