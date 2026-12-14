@@ -56,6 +56,20 @@ const Login = () => {
                         placeholder="Password"
                         onChange={(e) => setPassword(e.target.value)}
                     />
+                    <div className="demo-box">
+                        <span className="demo-title">Quick Demo Access</span>
+                        <button
+                            type="button"
+                            className="demo-btn"
+                            onClick={() => {
+                                setIdentifier("demo@gmail.com");
+                                setPassword("demo12345");
+                            }}
+                        >
+                            <span className="demo-role">Reader Demo (Auto-fill)</span>
+                            <span className="demo-email">demo@gmail.com</span>
+                        </button>
+                    </div>
                     <button type="submit" disabled={loading}>
                         {loading ? "Signing in..." : "Login"}
                     </button>
